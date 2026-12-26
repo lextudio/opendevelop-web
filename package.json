@@ -2,11 +2,15 @@
   "name": "opendevelop-web",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
-  "scripts": {
-    "build": "node fetch-site.mjs",
-    "preview": "wrangler dev",
-    "deploy": "npm run build && wrangler deploy"
+  "engines": {
+    "node": ">=22"
   },
-  "devDependencies": { "wrangler": "4.172.1" }
+  "scripts": {
+    "build": "echo The finished site is in site/",
+    "preview": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.172.1"
+  }
 }

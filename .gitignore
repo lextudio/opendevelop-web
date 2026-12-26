@@ -1,6 +1,4 @@
 node_modules/
-dist/
-downloads/
 .wrangler/
-tmp/
+/tmp/
 .DS_Store

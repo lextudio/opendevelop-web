@@ -7,7 +7,7 @@
   // Deploying creates the DNS record and the certificate. For a copy of this repository: another address, or take it out.
   "routes": [{ "pattern": "ide.opendevelop.net", "custom_domain": true }],
   "assets": {
-    "directory": "dist",
+    "directory": "site",
     // A missing file has to be answered with 404. The page takes it as a sign that there is a newer version.
     "not_found_handling": "none"
   }

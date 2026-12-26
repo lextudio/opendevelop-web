@@ -1,0 +1,3 @@
+# The files of site/ go to the server byte for byte.
+site/** -text
+site/v-*/** -diff

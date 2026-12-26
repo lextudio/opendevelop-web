@@ -6,8 +6,7 @@ Chrome and Edge, on the visitor's computer: the server only sends files.
 This is a preview, and <https://ide.opendevelop.net> runs it. It is built from the source in
 [`src/Main/Launchers/Browser`](https://github.com/lextudio/OpenDevelop/tree/master/src/Main/Launchers/Browser) of OpenDevelop.
 
-Each [release](https://github.com/lextudio/opendevelop-web/releases) has the finished site as `opendevelop-web.tar.gz`. This repository has only
-what puts it on Cloudflare.
+The finished site is in the folder `site`. Nothing is built here: the server gets the files as they are.
 
 ## Deploy to Cloudflare
 
@@ -17,10 +16,10 @@ these settings:
 | Setting | Value |
 |---|---|
 | Worker name | `opendevelop-web`, as in `wrangler.jsonc` |
-| Build command | `npm run build` |
+| Build command | none |
 | Deploy command | `npx wrangler deploy` |
 
-Each push then deploys what `site.json` names. From a computer, with Node 22 or later, `tar` and a Cloudflare account:
+Each push then deploys `site`. From a computer, with Node 22 or later and a Cloudflare account:
 
 ```
 npm install
@@ -35,13 +34,14 @@ Turn off for the address what changes files on the way, such as Rocket Loader an
 
 ## Change the version
 
-`site.json` names the releases and their SHA-256:
+Build the site in a checkout of OpenDevelop, as the README of its browser launcher describes (`build-site.ps1`, `split-site.ps1`, `stamp-site.ps1`), and
+put it here:
 
-- `releases`: the releases whose files the server has. Keep the one before the newest, for tabs that are still open.
-- `page`: the release that visitors get.
+```
+node update-site.mjs <OpenDevelop>/src/Main/Launchers/Browser/Page/out/wwwroot
+```
 
-Deploy a new release in two steps, as a deployment does not reach every place at once: first add it to `releases` and deploy, then change `page` and
-deploy again. To go back, change `page` to the release before.
+Then commit and push. The files of the version before stay for tabs that are still open. To go back, revert the commit.
 
 ## Other servers
 
