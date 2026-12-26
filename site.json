@@ -1,0 +1,7 @@
+{
+  "repository": "lextudio/opendevelop-web",
+  "page": "test-1",
+  "releases": [
+    { "tag": "test-1", "sha256": "b82b7cf27ee7cba84baa192bbeda72f487c3925b2437ced6bbfed0e5a2860cf8" }
+  ]
+}
