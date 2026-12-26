@@ -3,12 +3,12 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "OpenDevelop third-party package manifest",
-  "documentNamespace": "https://github.com/lextudio/OpenDevelop/sbom/a843debd-2d8c-4f8b-acf3-ec3cbbaaf4bd",
+  "documentNamespace": "https://github.com/lextudio/OpenDevelop/sbom/339032c0-e79a-4589-8d7e-d8b13498719a",
   "creationInfo": {
     "creators": [
       "Tool: OpenDevelop build/export-spdx-sbom.ps1"
     ],
-    "created": "2026-12-26T12:23:39.0982770Z"
+    "created": "2026-12-26T15:17:01.8031140Z"
   },
   "packages": [
     {
@@ -23,8 +23,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/CommunityToolkit.Mvvm@8.4.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/CommunityToolkit.Mvvm@8.4.2"
         }
       ]
     },
@@ -40,8 +40,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/DataGridExtensions@2.9.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/DataGridExtensions@2.9.1"
         }
       ]
     },
@@ -57,8 +57,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.Core@5.2.0-opendevelop.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.Core@5.2.0-opendevelop.1"
         }
       ]
     },
@@ -74,8 +74,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.OpenAvalon@5.2.0-opendevelop.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.OpenAvalon@5.2.0-opendevelop.1"
         }
       ]
     },
@@ -91,8 +91,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.Serializer.Xml@5.2.0-opendevelop.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.Serializer.Xml@5.2.0-opendevelop.1"
         }
       ]
     },
@@ -108,8 +108,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.Themes.VS.OpenAvalon@5.2.0-opendevelop.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.Themes.VS.OpenAvalon@5.2.0-opendevelop.1"
         }
       ]
     },
@@ -125,8 +125,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.Themes.VS2013.OpenAvalon@5.2.0-opendevelop.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Dirkster.AvalonDock.Themes.VS2013.OpenAvalon@5.2.0-opendevelop.1"
         }
       ]
     },
@@ -142,8 +142,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/editorconfig@0.18.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/editorconfig@0.18.0"
         }
       ]
     },
@@ -159,8 +159,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Fizzler@1.3.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Fizzler@1.3.1"
         }
       ]
     },
@@ -176,8 +176,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/GregsEx@0.5.7",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/GregsEx@0.5.7"
         }
       ]
     },
@@ -193,8 +193,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Humanizer.Core@2.14.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Humanizer.Core@2.14.1"
         }
       ]
     },
@@ -210,8 +210,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/ICSharpCode.AvalonEdit.OpenAvalon@6.3.1.136",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/ICSharpCode.AvalonEdit.OpenAvalon@6.3.1.136"
         }
       ]
     },
@@ -227,8 +227,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/ICSharpCode.AvalonEdit.TextMate.OpenAvalon@6.3.1.136",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/ICSharpCode.AvalonEdit.TextMate.OpenAvalon@6.3.1.136"
         }
       ]
     },
@@ -244,8 +244,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/ICSharpCode.BamlDecompiler@11.3.0.10298",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/ICSharpCode.BamlDecompiler@11.3.0.10298"
         }
       ]
     },
@@ -261,8 +261,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/ICSharpCode.Decompiler@11.3.0.10298",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/ICSharpCode.Decompiler@11.3.0.10298"
         }
       ]
     },
@@ -278,8 +278,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/ICSharpCode.ILSpyX@11.3.0.10298",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/ICSharpCode.ILSpyX@11.3.0.10298"
         }
       ]
     },
@@ -295,8 +295,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/JetBrains.Annotations@2021.2.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/JetBrains.Annotations@2021.2.0"
         }
       ]
     },
@@ -312,8 +312,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Json.More.Net@1.9.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Json.More.Net@1.9.0"
         }
       ]
     },
@@ -329,8 +329,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Json.More.Net@2.1.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Json.More.Net@2.1.1"
         }
       ]
     },
@@ -346,8 +346,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/JsonPointer.Net@3.0.3",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/JsonPointer.Net@3.0.3"
         }
       ]
     },
@@ -363,8 +363,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/JsonPointer.Net@5.3.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/JsonPointer.Net@5.3.1"
         }
       ]
     },
@@ -380,8 +380,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/JsonSchema.Net@5.2.6",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/JsonSchema.Net@5.2.6"
         }
       ]
     },
@@ -397,8 +397,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/JsonSchema.Net@7.4.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/JsonSchema.Net@7.4.0"
         }
       ]
     },
@@ -414,8 +414,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/K4os.Compression.LZ4@1.3.9",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/K4os.Compression.LZ4@1.3.9"
         }
       ]
     },
@@ -431,8 +431,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.DevFlow.Agent.Core@0.3.2-preview.22",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.DevFlow.Agent.Core@0.3.2-preview.22"
         }
       ]
     },
@@ -448,8 +448,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.DevFlow.Agent.Wpf.OpenAvalon@0.3.2-preview.22",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.DevFlow.Agent.Wpf.OpenAvalon@0.3.2-preview.22"
         }
       ]
     },
@@ -465,8 +465,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.Fonts.MapleMonoCN@7.9.12",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.Fonts.MapleMonoCN@7.9.12"
         }
       ]
     },
@@ -482,8 +482,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.Fonts.OpenMono@1.2.6",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.Fonts.OpenMono@1.2.6"
         }
       ]
     },
@@ -499,8 +499,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.Fonts.OpenMonoNerd@1.2.6",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.Fonts.OpenMonoNerd@1.2.6"
         }
       ]
     },
@@ -516,8 +516,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.FsAutoComplete@0.88.3-lextudio.50222541043.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.FsAutoComplete@0.88.3-lextudio.50222541043.1"
         }
       ]
     },
@@ -533,8 +533,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.SharpDbg.Cli@1.0.0-lextudio.51878255540.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.SharpDbg.Cli@1.0.0-lextudio.51878255540.1"
         }
       ]
     },
@@ -550,8 +550,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.UI.DataTransfer@1.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.UI.DataTransfer@1.0.0"
         }
       ]
     },
@@ -567,8 +567,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.UI.Text.Core@2.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.UI.Text.Core@2.0.0"
         }
       ]
     },
@@ -584,8 +584,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LeXtudio.Wpf.Toolkit@3.7.4",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LeXtudio.Wpf.Toolkit@3.7.4"
         }
       ]
     },
@@ -601,8 +601,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/LibGhostty.Net@1.2.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/LibGhostty.Net@1.2.0"
         }
       ]
     },
@@ -618,8 +618,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/log4net@3.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/log4net@3.6.0"
         }
       ]
     },
@@ -635,8 +635,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Markdig.Signed@0.44.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Markdig.Signed@0.44.0"
         }
       ]
     },
@@ -652,8 +652,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/McMaster.Extensions.CommandLineUtils@5.1.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/McMaster.Extensions.CommandLineUtils@5.1.0"
         }
       ]
     },
@@ -669,8 +669,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/MessagePack.Annotations@3.1.12",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/MessagePack.Annotations@3.1.12"
         }
       ]
     },
@@ -686,8 +686,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/MessagePack@3.1.12",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/MessagePack@3.1.12"
         }
       ]
     },
@@ -703,8 +703,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.ApplicationInsights@2.21.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.ApplicationInsights@2.21.0"
         }
       ]
     },
@@ -720,8 +720,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.ApplicationInsights@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.ApplicationInsights@2.23.0"
         }
       ]
     },
@@ -737,8 +737,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@10.0.5"
         }
       ]
     },
@@ -754,8 +754,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@5.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@5.0.0"
         }
       ]
     },
@@ -771,8 +771,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@6.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@6.0.0"
         }
       ]
     },
@@ -788,8 +788,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Build.Framework@18.8.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Build.Framework@18.8.2"
         }
       ]
     },
@@ -805,8 +805,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Build.Runtime@18.8.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Build.Runtime@18.8.2"
         }
       ]
     },
@@ -822,8 +822,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Build.Tasks.Core@18.8.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Build.Tasks.Core@18.8.2"
         }
       ]
     },
@@ -839,8 +839,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Build.Utilities.Core@18.8.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Build.Utilities.Core@18.8.2"
         }
       ]
     },
@@ -856,8 +856,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Build@18.8.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Build@18.8.2"
         }
       ]
     },
@@ -873,8 +873,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.0.0"
         }
       ]
     },
@@ -890,8 +890,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.12.0"
         }
       ]
     },
@@ -907,8 +907,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.CSharp.Features@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.CSharp.Features@5.12.0"
         }
       ]
     },
@@ -924,8 +924,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.CSharp.Workspaces@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.CSharp.Workspaces@5.12.0"
         }
       ]
     },
@@ -941,8 +941,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.0.0"
         }
       ]
     },
@@ -958,8 +958,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.12.0"
         }
       ]
     },
@@ -975,8 +975,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Elfie@1.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Elfie@1.0.0"
         }
       ]
     },
@@ -992,8 +992,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Features@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Features@5.12.0"
         }
       ]
     },
@@ -1009,8 +1009,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Scripting.Common@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Scripting.Common@5.12.0"
         }
       ]
     },
@@ -1026,8 +1026,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.VisualBasic.Features@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.VisualBasic.Features@5.12.0"
         }
       ]
     },
@@ -1043,8 +1043,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.VisualBasic.Workspaces@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.VisualBasic.Workspaces@5.12.0"
         }
       ]
     },
@@ -1060,8 +1060,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.VisualBasic@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.VisualBasic@5.12.0"
         }
       ]
     },
@@ -1077,8 +1077,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Workspaces.Common@5.12.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.CodeAnalysis.Workspaces.Common@5.12.0"
         }
       ]
     },
@@ -1094,8 +1094,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Diagnostics.NETCore.Client@0.2.661903",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Diagnostics.NETCore.Client@0.2.661903"
         }
       ]
     },
@@ -1111,8 +1111,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.DiaSymReader@2.2.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.DiaSymReader@2.2.10"
         }
       ]
     },
@@ -1128,8 +1128,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.DotNet.PlatformAbstractions@3.1.6",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.DotNet.PlatformAbstractions@3.1.6"
         }
       ]
     },
@@ -1145,8 +1145,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.12"
         }
       ]
     },
@@ -1162,8 +1162,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Extensions.DependencyInjection@11.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Extensions.DependencyInjection@11.0.0"
         }
       ]
     },
@@ -1179,8 +1179,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Extensions.DependencyModel@10.0.6",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Extensions.DependencyModel@10.0.6"
         }
       ]
     },
@@ -1196,8 +1196,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@6.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@6.0.0"
         }
       ]
     },
@@ -1213,8 +1213,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Extensions.ObjectPool@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Extensions.ObjectPool@10.0.5"
         }
       ]
     },
@@ -1230,8 +1230,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Extensions.ObjectPool@5.0.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Extensions.ObjectPool@5.0.10"
         }
       ]
     },
@@ -1247,8 +1247,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.NET.ILLink.Tasks@11.0.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.NET.ILLink.Tasks@11.0.1"
         }
       ]
     },
@@ -1264,8 +1264,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.NET.Sdk.WebAssembly.Pack@11.0.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.NET.Sdk.WebAssembly.Pack@11.0.1"
         }
       ]
     },
@@ -1281,8 +1281,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.NET.StringTools@18.4.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.NET.StringTools@18.4.0"
         }
       ]
     },
@@ -1298,8 +1298,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.NET.StringTools@18.8.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.NET.StringTools@18.8.2"
         }
       ]
     },
@@ -1315,8 +1315,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.PowerShell.MarkdownRender@7.2.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.PowerShell.MarkdownRender@7.2.1"
         }
       ]
     },
@@ -1332,8 +1332,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.PowerShell.SDK@7.4.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.PowerShell.SDK@7.4.0"
         }
       ]
     },
@@ -1349,8 +1349,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.PowerShell.SDK@7.6.4",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.PowerShell.SDK@7.6.4"
         }
       ]
     },
@@ -1366,8 +1366,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Abstractions@10.0.302",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Abstractions@10.0.302"
         }
       ]
     },
@@ -1383,8 +1383,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Core.Contracts@10.0.302",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Core.Contracts@10.0.302"
         }
       ]
     },
@@ -1400,8 +1400,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Core@10.0.302",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Core@10.0.302"
         }
       ]
     },
@@ -1417,8 +1417,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Edge@10.0.302",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Edge@10.0.302"
         }
       ]
     },
@@ -1434,8 +1434,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.IDE@10.0.302",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.IDE@10.0.302"
         }
       ]
     },
@@ -1451,8 +1451,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Orchestrator.RunnableProjects@10.0.302",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Orchestrator.RunnableProjects@10.0.302"
         }
       ]
     },
@@ -1468,8 +1468,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Utils@10.0.302",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.TemplateEngine.Utils@10.0.302"
         }
       ]
     },
@@ -1485,8 +1485,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Composition@17.13.41",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Composition@17.13.41"
         }
       ]
     },
@@ -1502,8 +1502,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.CoreUtility@17.3.198.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.CoreUtility@17.3.198.5"
         }
       ]
     },
@@ -1519,8 +1519,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Text.Data@17.3.198.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Text.Data@17.3.198.5"
         }
       ]
     },
@@ -1536,8 +1536,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Text.Logic@17.3.198.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Text.Logic@17.3.198.5"
         }
       ]
     },
@@ -1553,8 +1553,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Text.UI@17.3.198.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Text.UI@17.3.198.5"
         }
       ]
     },
@@ -1570,8 +1570,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Threading.Only@17.14.15",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Threading.Only@17.14.15"
         }
       ]
     },
@@ -1587,8 +1587,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Validation@17.13.22",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.VisualStudio.Validation@17.13.22"
         }
       ]
     },
@@ -1604,8 +1604,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Win32.Registry.AccessControl@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Win32.Registry.AccessControl@10.0.5"
         }
       ]
     },
@@ -1621,8 +1621,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Win32.Registry.AccessControl@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Win32.Registry.AccessControl@8.0.0"
         }
       ]
     },
@@ -1638,8 +1638,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Win32.SystemEvents@10.0.11",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Win32.SystemEvents@10.0.11"
         }
       ]
     },
@@ -1655,8 +1655,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Microsoft.Xaml.Behaviors.Wpf@1.1.142",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Microsoft.Xaml.Behaviors.Wpf@1.1.142"
         }
       ]
     },
@@ -1672,8 +1672,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Mono.Cecil@0.11.6",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Mono.Cecil@0.11.6"
         }
       ]
     },
@@ -1689,8 +1689,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Mono.TextTemplating@3.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Mono.TextTemplating@3.0.0"
         }
       ]
     },
@@ -1706,8 +1706,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Nerdbank.MessagePack@1.2.4",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Nerdbank.MessagePack@1.2.4"
         }
       ]
     },
@@ -1723,8 +1723,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Nerdbank.Streams@2.13.16",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Nerdbank.Streams@2.13.16"
         }
       ]
     },
@@ -1740,8 +1740,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Newtonsoft.Json@13.0.4",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Newtonsoft.Json@13.0.4"
         }
       ]
     },
@@ -1757,8 +1757,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Commands@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Commands@7.6.0"
         }
       ]
     },
@@ -1774,8 +1774,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Common@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Common@7.6.0"
         }
       ]
     },
@@ -1791,8 +1791,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Configuration@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Configuration@7.6.0"
         }
       ]
     },
@@ -1808,8 +1808,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Credentials@6.13.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Credentials@6.13.2"
         }
       ]
     },
@@ -1825,8 +1825,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Credentials@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Credentials@7.6.0"
         }
       ]
     },
@@ -1842,8 +1842,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.DependencyResolver.Core@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.DependencyResolver.Core@7.6.0"
         }
       ]
     },
@@ -1859,8 +1859,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Frameworks@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Frameworks@7.6.0"
         }
       ]
     },
@@ -1876,8 +1876,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.LibraryModel@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.LibraryModel@7.6.0"
         }
       ]
     },
@@ -1893,8 +1893,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Packaging@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Packaging@7.6.0"
         }
       ]
     },
@@ -1910,8 +1910,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.ProjectModel@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.ProjectModel@7.6.0"
         }
       ]
     },
@@ -1927,8 +1927,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Protocol@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Protocol@7.6.0"
         }
       ]
     },
@@ -1944,8 +1944,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NuGet.Versioning@7.6.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NuGet.Versioning@7.6.0"
         }
       ]
     },
@@ -1961,8 +1961,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/NWayland@0.12.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/NWayland@0.12.5"
         }
       ]
     },
@@ -1978,8 +1978,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/OpenAvalon.Browser@12.0.0-preview.225",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/OpenAvalon.Browser@12.0.0-preview.225"
         }
       ]
     },
@@ -1995,8 +1995,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/OpenAvalon.Runtime@12.0.0-preview.225",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/OpenAvalon.Runtime@12.0.0-preview.225"
         }
       ]
     },
@@ -2012,8 +2012,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/OpenAvalon.WindowsFormsIntegration@12.0.0-preview.225",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/OpenAvalon.WindowsFormsIntegration@12.0.0-preview.225"
         }
       ]
     },
@@ -2029,8 +2029,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/OpenAvalon.WinForms@12.0.0-preview.225",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/OpenAvalon.WinForms@12.0.0-preview.225"
         }
       ]
     },
@@ -2046,8 +2046,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/OpenAvalon.Wpf@12.0.0-preview.225",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/OpenAvalon.Wpf@12.0.0-preview.225"
         }
       ]
     },
@@ -2063,8 +2063,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/OpenFontSharp@1.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/OpenFontSharp@1.0.0"
         }
       ]
     },
@@ -2080,8 +2080,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/PolyType@1.3.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/PolyType@1.3.1"
         }
       ]
     },
@@ -2097,8 +2097,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Porta.Pty@2.2.3",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Porta.Pty@2.2.3"
         }
       ]
     },
@@ -2114,8 +2114,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Roslynator.CodeFixes@5.0.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Roslynator.CodeFixes@5.0.1"
         }
       ]
     },
@@ -2131,8 +2131,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Roslynator.Refactorings@5.0.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Roslynator.Refactorings@5.0.1"
         }
       ]
     },
@@ -2148,8 +2148,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.Core@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.Core@2.23.0"
         }
       ]
     },
@@ -2165,8 +2165,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.GLFW@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.GLFW@2.23.0"
         }
       ]
     },
@@ -2182,8 +2182,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.Input.Common@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.Input.Common@2.23.0"
         }
       ]
     },
@@ -2199,8 +2199,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.Input.Glfw@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.Input.Glfw@2.23.0"
         }
       ]
     },
@@ -2216,8 +2216,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.Input@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.Input@2.23.0"
         }
       ]
     },
@@ -2233,8 +2233,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.Maths@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.Maths@2.23.0"
         }
       ]
     },
@@ -2250,8 +2250,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.WebGPU@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.WebGPU@2.23.0"
         }
       ]
     },
@@ -2267,8 +2267,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.Windowing.Common@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.Windowing.Common@2.23.0"
         }
       ]
     },
@@ -2284,8 +2284,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.Windowing.Glfw@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.Windowing.Glfw@2.23.0"
         }
       ]
     },
@@ -2301,8 +2301,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Silk.NET.Windowing@2.23.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Silk.NET.Windowing@2.23.0"
         }
       ]
     },
@@ -2318,8 +2318,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/SkiaSharp@3.119.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/SkiaSharp@3.119.2"
         }
       ]
     },
@@ -2335,8 +2335,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/StbImageSharp@2.30.15",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/StbImageSharp@2.30.15"
         }
       ]
     },
@@ -2352,8 +2352,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/StbImageWriteSharp@1.16.7",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/StbImageWriteSharp@1.16.7"
         }
       ]
     },
@@ -2369,8 +2369,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/StreamJsonRpc@2.25.29",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/StreamJsonRpc@2.25.29"
         }
       ]
     },
@@ -2386,8 +2386,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.CodeDom@10.0.11",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.CodeDom@10.0.11"
         }
       ]
     },
@@ -2403,8 +2403,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ComponentModel.Composition.Registration@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ComponentModel.Composition.Registration@10.0.5"
         }
       ]
     },
@@ -2420,8 +2420,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ComponentModel.Composition.Registration@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ComponentModel.Composition.Registration@8.0.0"
         }
       ]
     },
@@ -2437,8 +2437,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ComponentModel.Composition@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ComponentModel.Composition@10.0.5"
         }
       ]
     },
@@ -2454,8 +2454,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Composition.AttributedModel@10.0.16",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Composition.AttributedModel@10.0.16"
         }
       ]
     },
@@ -2471,8 +2471,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Composition.Convention@10.0.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Composition.Convention@10.0.10"
         }
       ]
     },
@@ -2488,8 +2488,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Composition.Hosting@10.0.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Composition.Hosting@10.0.10"
         }
       ]
     },
@@ -2505,8 +2505,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Composition.Runtime@10.0.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Composition.Runtime@10.0.10"
         }
       ]
     },
@@ -2522,8 +2522,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Composition.TypedParts@10.0.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Composition.TypedParts@10.0.10"
         }
       ]
     },
@@ -2539,8 +2539,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Configuration.ConfigurationManager@10.0.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Configuration.ConfigurationManager@10.0.10"
         }
       ]
     },
@@ -2556,8 +2556,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Configuration.ConfigurationManager@10.0.11",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Configuration.ConfigurationManager@10.0.11"
         }
       ]
     },
@@ -2573,8 +2573,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Configuration.ConfigurationManager@10.0.4",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Configuration.ConfigurationManager@10.0.4"
         }
       ]
     },
@@ -2590,8 +2590,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Data.Odbc@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Data.Odbc@10.0.5"
         }
       ]
     },
@@ -2607,8 +2607,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Data.Odbc@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Data.Odbc@8.0.0"
         }
       ]
     },
@@ -2624,8 +2624,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Data.OleDb@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Data.OleDb@10.0.5"
         }
       ]
     },
@@ -2641,8 +2641,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Data.OleDb@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Data.OleDb@8.0.0"
         }
       ]
     },
@@ -2658,8 +2658,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Data.SqlClient@4.9.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Data.SqlClient@4.9.1"
         }
       ]
     },
@@ -2675,8 +2675,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Diagnostics.EventLog@10.0.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Diagnostics.EventLog@10.0.10"
         }
       ]
     },
@@ -2692,8 +2692,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Diagnostics.EventLog@10.0.11",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Diagnostics.EventLog@10.0.11"
         }
       ]
     },
@@ -2709,8 +2709,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Diagnostics.EventLog@10.0.4",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Diagnostics.EventLog@10.0.4"
         }
       ]
     },
@@ -2726,8 +2726,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Diagnostics.PerformanceCounter@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Diagnostics.PerformanceCounter@10.0.5"
         }
       ]
     },
@@ -2743,8 +2743,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Diagnostics.PerformanceCounter@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Diagnostics.PerformanceCounter@8.0.0"
         }
       ]
     },
@@ -2760,8 +2760,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.DirectoryServices.AccountManagement@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.DirectoryServices.AccountManagement@10.0.5"
         }
       ]
     },
@@ -2777,8 +2777,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.DirectoryServices.AccountManagement@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.DirectoryServices.AccountManagement@8.0.0"
         }
       ]
     },
@@ -2794,8 +2794,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.DirectoryServices.Protocols@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.DirectoryServices.Protocols@10.0.5"
         }
       ]
     },
@@ -2811,8 +2811,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.DirectoryServices.Protocols@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.DirectoryServices.Protocols@8.0.0"
         }
       ]
     },
@@ -2828,8 +2828,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.DirectoryServices@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.DirectoryServices@10.0.5"
         }
       ]
     },
@@ -2845,8 +2845,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.DirectoryServices@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.DirectoryServices@8.0.0"
         }
       ]
     },
@@ -2862,8 +2862,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Drawing.Common@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Drawing.Common@10.0.5"
         }
       ]
     },
@@ -2879,8 +2879,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Drawing.Common@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Drawing.Common@8.0.0"
         }
       ]
     },
@@ -2896,8 +2896,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Formats.Nrbf@10.0.11",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Formats.Nrbf@10.0.11"
         }
       ]
     },
@@ -2913,8 +2913,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.IO.Abstractions@22.1.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.IO.Abstractions@22.1.1"
         }
       ]
     },
@@ -2930,8 +2930,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.IO.Packaging@11.0.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.IO.Packaging@11.0.1"
         }
       ]
     },
@@ -2947,8 +2947,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.IO.Ports@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.IO.Ports@10.0.5"
         }
       ]
     },
@@ -2964,8 +2964,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.IO.Ports@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.IO.Ports@8.0.0"
         }
       ]
     },
@@ -2981,8 +2981,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Management@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Management@10.0.5"
         }
       ]
     },
@@ -2998,8 +2998,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Management@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Management@8.0.0"
         }
       ]
     },
@@ -3015,8 +3015,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Net.Http.WinHttpHandler@10.0.16",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Net.Http.WinHttpHandler@10.0.16"
         }
       ]
     },
@@ -3032,8 +3032,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Private.ServiceModel@4.10.3",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Private.ServiceModel@4.10.3"
         }
       ]
     },
@@ -3049,8 +3049,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Reflection.Context@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Reflection.Context@10.0.5"
         }
       ]
     },
@@ -3066,8 +3066,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Reflection.Context@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Reflection.Context@8.0.0"
         }
       ]
     },
@@ -3083,8 +3083,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Reflection.MetadataLoadContext@10.0.4",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Reflection.MetadataLoadContext@10.0.4"
         }
       ]
     },
@@ -3100,8 +3100,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Resources.Extensions@10.0.11",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Resources.Extensions@10.0.11"
         }
       ]
     },
@@ -3117,8 +3117,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Runtime.Caching@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Runtime.Caching@10.0.5"
         }
       ]
     },
@@ -3134,8 +3134,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Runtime.Caching@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Runtime.Caching@8.0.0"
         }
       ]
     },
@@ -3151,8 +3151,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Security.Cryptography.Pkcs@11.0.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Security.Cryptography.Pkcs@11.0.1"
         }
       ]
     },
@@ -3168,8 +3168,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Security.Cryptography.ProtectedData@10.0.10",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Security.Cryptography.ProtectedData@10.0.10"
         }
       ]
     },
@@ -3185,8 +3185,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Security.Cryptography.ProtectedData@10.0.11",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Security.Cryptography.ProtectedData@10.0.11"
         }
       ]
     },
@@ -3202,8 +3202,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Security.Cryptography.ProtectedData@10.0.4",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Security.Cryptography.ProtectedData@10.0.4"
         }
       ]
     },
@@ -3219,8 +3219,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Security.Cryptography.Xml@11.0.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Security.Cryptography.Xml@11.0.1"
         }
       ]
     },
@@ -3236,8 +3236,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Security.Permissions@10.0.11",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Security.Permissions@10.0.11"
         }
       ]
     },
@@ -3253,8 +3253,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.Duplex@4.10.3",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.Duplex@4.10.3"
         }
       ]
     },
@@ -3270,8 +3270,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.Http@10.0.652802",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.Http@10.0.652802"
         }
       ]
     },
@@ -3287,8 +3287,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.Http@4.10.3",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.Http@4.10.3"
         }
       ]
     },
@@ -3304,8 +3304,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.NetFramingBase@10.0.652802",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.NetFramingBase@10.0.652802"
         }
       ]
     },
@@ -3321,8 +3321,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.NetTcp@10.0.652802",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.NetTcp@10.0.652802"
         }
       ]
     },
@@ -3338,8 +3338,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.NetTcp@4.10.3",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.NetTcp@4.10.3"
         }
       ]
     },
@@ -3355,8 +3355,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.Primitives@10.0.652802",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.Primitives@10.0.652802"
         }
       ]
     },
@@ -3372,8 +3372,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.Primitives@4.10.3",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.Primitives@4.10.3"
         }
       ]
     },
@@ -3389,8 +3389,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.Security@4.10.3",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.Security@4.10.3"
         }
       ]
     },
@@ -3406,8 +3406,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.Syndication@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.Syndication@10.0.5"
         }
       ]
     },
@@ -3423,8 +3423,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceModel.Syndication@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceModel.Syndication@8.0.0"
         }
       ]
     },
@@ -3440,8 +3440,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceProcess.ServiceController@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceProcess.ServiceController@10.0.5"
         }
       ]
     },
@@ -3457,8 +3457,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.ServiceProcess.ServiceController@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.ServiceProcess.ServiceController@8.0.0"
         }
       ]
     },
@@ -3474,8 +3474,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Speech@10.0.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Speech@10.0.5"
         }
       ]
     },
@@ -3491,8 +3491,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Speech@8.0.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Speech@8.0.0"
         }
       ]
     },
@@ -3508,8 +3508,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Web.Services.Description@4.10.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Web.Services.Description@4.10.0"
         }
       ]
     },
@@ -3525,8 +3525,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Web.Services.Description@8.1.2",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Web.Services.Description@8.1.2"
         }
       ]
     },
@@ -3542,8 +3542,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/System.Windows.Extensions@11.0.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/System.Windows.Extensions@11.0.1"
         }
       ]
     },
@@ -3559,8 +3559,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TestableIO.System.IO.Abstractions.Wrappers@22.1.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TestableIO.System.IO.Abstractions.Wrappers@22.1.1"
         }
       ]
     },
@@ -3576,8 +3576,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TestableIO.System.IO.Abstractions@22.1.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TestableIO.System.IO.Abstractions@22.1.1"
         }
       ]
     },
@@ -3593,8 +3593,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Testably.Abstractions.FileSystem.Interface@10.1.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Testably.Abstractions.FileSystem.Interface@10.1.0"
         }
       ]
     },
@@ -3610,8 +3610,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TextMateSharp.Grammars@3.0.0-preview.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TextMateSharp.Grammars@3.0.0-preview.1"
         }
       ]
     },
@@ -3627,8 +3627,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TextMateSharp@3.0.0-preview.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TextMateSharp@3.0.0-preview.1"
         }
       ]
     },
@@ -3644,8 +3644,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Tmds.DBus.Protocol@0.95.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Tmds.DBus.Protocol@0.95.1"
         }
       ]
     },
@@ -3661,8 +3661,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TomsToolbox.Composition.MicrosoftExtensions@2.24.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TomsToolbox.Composition.MicrosoftExtensions@2.24.0"
         }
       ]
     },
@@ -3678,8 +3678,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TomsToolbox.Composition@2.24.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TomsToolbox.Composition@2.24.0"
         }
       ]
     },
@@ -3695,8 +3695,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TomsToolbox.Essentials@2.24.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TomsToolbox.Essentials@2.24.0"
         }
       ]
     },
@@ -3712,8 +3712,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TomsToolbox.ObservableCollections@2.24.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TomsToolbox.ObservableCollections@2.24.0"
         }
       ]
     },
@@ -3729,8 +3729,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TomsToolbox.Wpf.Composition.AttributedModel@2.24.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TomsToolbox.Wpf.Composition.AttributedModel@2.24.0"
         }
       ]
     },
@@ -3746,8 +3746,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TomsToolbox.Wpf.Composition@2.24.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TomsToolbox.Wpf.Composition@2.24.0"
         }
       ]
     },
@@ -3763,8 +3763,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TomsToolbox.Wpf.Styles@2.24.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TomsToolbox.Wpf.Styles@2.24.0"
         }
       ]
     },
@@ -3780,8 +3780,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/TomsToolbox.Wpf@2.24.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/TomsToolbox.Wpf@2.24.0"
         }
       ]
     },
@@ -3797,8 +3797,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Ultz.Native.GLFW@3.4.0",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Ultz.Native.GLFW@3.4.0"
         }
       ]
     },
@@ -3814,8 +3814,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/Uno.Fonts.Roboto@2.10.1",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/Uno.Fonts.Roboto@2.10.1"
         }
       ]
     },
@@ -3831,8 +3831,8 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:nuget/WebGPUSharp@0.5.5",
-          "referenceType": "purl"
+          "referenceType": "purl",
+          "referenceLocator": "pkg:nuget/WebGPUSharp@0.5.5"
         }
       ]
     }
