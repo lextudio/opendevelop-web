@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "rid": "win-arm64",
+  "inputs": {
+    "native": {
+      "managedBinding": "Silk.NET.WebGPU 2.23.0",
+      "nativePackage": "Silk.NET.WebGPU.Native.WGPU 2.23.0",
+      "repository": "https://github.com/gfx-rs/wgpu-native.git",
+      "revision": "33133da4ec5a0174cb21539ef2d3346f75200411",
+      "webGpuHeadersRevision": "aef5e428a1fdab2ea770581ae7c95d8779984e0a",
+      "backendAbi": "PROGPU_NATIVE_BACKEND_ABI_WGPU_NATIVE_2024_05"
+    },
+    "build": {
+      "wgpuRevision": "87576b72b37c6b78b41104eb25fc31893af94092",
+      "rustVersion": "1.98.1",
+      "lockSha256": "3740ec190969a9f4d7a244bed8790c1b947df4b943bb4d71045bf3a6f4e01163",
+      "feature": "dxc_shader_compiler"
+    },
+    "shader": {
+      "wgpuRevision": "87576b72b37c6b78b41104eb25fc31893af94092",
+      "nagaVersion": "0.19.2",
+      "patchSha256": "048251c667d3807f8bf28f6dc7d7d30f47cf08316c86c4b6f627f247d8575847",
+      "modifiedFiles": [
+        {
+          "path": "naga/src/back/hlsl/writer.rs",
+          "originalSha256": "8e61501bae6982273a525734d3e446694d4bf7a081419ec312c32b354e89d3ef",
+          "patchedSha256": "26ce406b7a707d7d46f903e86e0f6dbdbc1693ae0c7b0e0a88811678b6dadad2"
+        }
+      ]
+    }
+  },
+  "files": {
+    "LICENSE.MIT": "885bec93203d42cd1e93c5b273626e1cf52b519a31fc49f45bd689f77ff62378",
+    "webgpu-headers-LICENSE": "55fdaed683a2d7330a4102faf61f45ec12a0526aada329c4f89f7df0a523116a",
+    "wgpu-native-build.json": "b44199ee25b428b0bde46e5c6ec4ce8a1654f94032a2ff894756167fff1a4f12",
+    "wgpu-LICENSE.MIT": "c7fea58d1cfe49634cd92e54fc10a9d871f4b275321a4cd8c09e449122caaeb4",
+    "wgpu-LICENSE.APACHE": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+    "wgpu_native.dll": "2eaceb515e271eda93e6829b6a0c5097957fe8f3cde79723d5117aaa81b9206a",
+    "LICENSE.APACHE": "6d1d968fb225eca367cb7f0b8831ab012a35d92b547e945e17ef8e7b05c3e5cc"
+  },
+  "qualification": "package-input-only"
+}

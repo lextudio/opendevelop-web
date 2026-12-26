@@ -8,7 +8,7 @@
 
 # A folder with a version never changes. A browser would keep the answer that a file is missing, too, so deploy-site.ps1 writes this rule
 # for each version that is there.
-/v-aab66c7c5395/*
+/v-f2cbe45e9aad/*
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
