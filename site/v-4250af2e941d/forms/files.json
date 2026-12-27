@@ -1,0 +1,17 @@
+[
+  "System.Private.Windows.GdiPlus.dll",
+  "OpenAvalon.Web.WebView2.WinForms.dll",
+  "SkiaSharp.dll",
+  "OpenDevelop.Launchers.Browser.WindowsForms.dll",
+  "WindowsFormsIntegration.dll",
+  "System.Resources.Extensions.dll",
+  "StbImageWriteSharp.dll",
+  "System.Windows.Forms.dll",
+  "LibreWinForms.Platform.dll",
+  "System.Windows.Forms.Design.dll",
+  "System.Windows.Forms.Primitives.dll",
+  "Microsoft.VisualBasic.Forms.dll",
+  "System.CodeDom.dll",
+  "OpenAvalon.WinForms.dll",
+  "System.Drawing.Common.dll"
+]
